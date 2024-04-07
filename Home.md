@@ -1,3 +1,6 @@
+**Tips:**  
+[How to get characters 3D models](https://pastebin.com/RYWxi2uV)
+
 **Necessary Tools:**  
 3DS Max  
 [RW IO](http://gta.rockstarvision.com/3dsmax/rwio_3.4b.zip)  
