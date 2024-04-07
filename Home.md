@@ -8,8 +8,8 @@
 
 **Games documentation:**
 
-Simple character conversion for GTA SA In-game
+[Simple character conversion for GTA SA In-game](https://github.com/jessicanataliagta/mutare/wiki/Simple-character-conversion-for-GTA-SA-In‐game)
 
-Simple character conversion for GTA VC In-game
+[Simple character conversion for GTA VC In-game](https://github.com/jessicanataliagta/mutare/wiki/Simple-character-conversion-for-GTA-VC-In‐game)
 
 Simple character conversion for GTA III In-game
