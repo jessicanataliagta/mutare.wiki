@@ -1,3 +1,7 @@
+**Necessary Tools:**
+3DS Max
+[RW IO](http://gta.rockstarvision.com/3dsmax/rwio_3.4b.zip)
+
 **Initial preparations:**
 
 [How to pose your skin](https://github.com/jessicanataliagta/mutare/wiki/How-to-pose-your-skin)
