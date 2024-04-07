@@ -1,10 +1,11 @@
-**Tips:**  
-[How to get characters 3D models](https://pastebin.com/RYWxi2uV)  
-[How to create a Custom Profile](https://github.com/jessicanataliagta/mutare/wiki/How-to-create-a-Custom-Profile)  
-
 **Necessary Tools:**  
 3DS Max  
 [RW IO](http://gta.rockstarvision.com/3dsmax/rwio_3.4b.zip)  
+[Mod Skins and Bones (For GTA 3)](https://www.mixmods.com.br/2018/08/iii-skin-and-bones-3-0-xbox-peds-claude-corpo-suave/)  
+
+**Tips:**  
+[How to get characters 3D models](https://pastebin.com/RYWxi2uV)  
+[How to create a Custom Profile](https://github.com/jessicanataliagta/mutare/wiki/How-to-create-a-Custom-Profile)  
 
 **Initial preparations:**
 
