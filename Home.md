@@ -1,6 +1,6 @@
 **Necessary Tools:**
-3DS Max
-[RW IO](http://gta.rockstarvision.com/3dsmax/rwio_3.4b.zip)
+3DS Max  
+[RW IO](http://gta.rockstarvision.com/3dsmax/rwio_3.4b.zip)  
 
 **Initial preparations:**
 
