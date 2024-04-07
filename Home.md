@@ -2,7 +2,7 @@ Documentation Idex:
 
 Initial preparations:
 
-How to pose your skin
+[How to pose your skin](https://github.com/jessicanataliagta/mutare/wiki/How-to-pose-your-skin)
 
 How to use Mixamo auto rig
 
