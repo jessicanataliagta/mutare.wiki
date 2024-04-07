@@ -1,12 +1,12 @@
-Documentation Idex:
-
-Initial preparations:
+**Initial preparations:**
 
 [How to pose your skin](https://github.com/jessicanataliagta/mutare/wiki/How-to-pose-your-skin)
 
-How to use Mixamo auto rig
+**Auto RIG options:** 
 
-Games documentation:
+[How to use Mixamo auto rig](https://github.com/jessicanataliagta/mutare/wiki/How-to-use-Mixamo-auto-rig)
+
+**Games documentation:**
 
 Simple character conversion for GTA SA In-game
 
