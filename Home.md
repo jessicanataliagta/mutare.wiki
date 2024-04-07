@@ -1,5 +1,6 @@
 **Tips:**  
-[How to get characters 3D models](https://pastebin.com/RYWxi2uV)
+[How to get characters 3D models](https://pastebin.com/RYWxi2uV)  
+[How to create a Custom Profile](https://github.com/jessicanataliagta/mutare/wiki/How-to-create-a-Custom-Profile)  
 
 **Necessary Tools:**  
 3DS Max  
