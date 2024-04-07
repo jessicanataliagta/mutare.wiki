@@ -7,6 +7,7 @@ How to pose your skin
 How to use Mixamo auto rig
 
 Games documentation:
+
 Simple character conversion for GTA SA In-game
 
 Simple character conversion for GTA VC In-game
