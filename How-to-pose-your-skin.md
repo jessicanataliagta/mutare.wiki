@@ -1,6 +1,6 @@
 First of all, you need to pose and adjust the scale of the new model to fit the size and position from the original game model that you want to replace. 
  
-To pose your character, it will be necessary that the character already have a skin rig, so you can move the bones to match the positions of the model that you want to replace. If your model do not have a skin rig, you can make a temporary rig on mixamo just for adjust pose and scale. Keep in mind that you need to do a new auto rig after adjusting the pose and scale, because rigs usually breaks scale and size being changed.  
+To pose your character, it will be necessary that the character already have a skin rig, so you can move the bones to match the positions of the model that you want to replace. If your model do not have a skin rig, you can make a temporary rig on mixamo just for adjust pose and scale. Keep in mind that you need to do a new auto rig after adjusting the pose and scale, because rigs usually breaks when position and scale is changed.  
 
 Usually, the model that you are going to convert probably will already have a skin rig  
 
