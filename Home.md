@@ -22,3 +22,9 @@
 [Simple character conversion for GTA VC In-game](https://github.com/jessicanataliagta/mutare/wiki/Simple-character-conversion-for-GTA-VC-In‐game)
 
 Simple character conversion for GTA III In-game
+
+--  
+
+**Convert a game skeleton to another game**  
+
+[Converting GTA V SKIN RIG to San Andreas](https://github.com/jessicanataliagta/mutare/wiki/Converting-GTA-V-SKIN-RIG-to-San-Andreas)  
