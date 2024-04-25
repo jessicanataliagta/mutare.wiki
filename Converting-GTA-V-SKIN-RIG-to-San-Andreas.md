@@ -10,7 +10,7 @@ Download blender and install the scripts: [blender_io_GTA5Ped](https://github.co
 
 Export your ped model using open IV
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/c152ea45-3007-406e-a803-8265dbd96d77)  
-Note: it seems that not all skins are located in "D:\GTAV\x64e.rpf", some of them seems to be located in update/dlc .rpf files, so you will need to look by your own. Maybe RPF Explorer from CodeWalker might help you find it, since it has a global search by name. You can see the peds names on sites like [this one](https://forge.plebmasters.de/peds).  
+Note: it seems that not all skins are located in "x64e.rpf", some of them seems to be located in update/dlc .rpf files, so you will need to look by your own. Maybe RPF Explorer from CodeWalker might help you find it, since it has a global search by name. You can see the peds names on sites like [this one](https://forge.plebmasters.de/peds).  
 
 Open the ped model on openiv (codewalker seems to give the wrong model name sometimes). In GTA V and IV the peds models have more than one body parts, so one pedestrian file is actually 3 or 5 peds merged into one. The body parts are not random, instead, it uses a logic by name like 001, 002, 003 so each part with 001 should fit the parts with the name 001. What you need to do is enable each body part until you get an entire ped, then copy the bodypart name and paste on a notepad.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/1038137e-ca53-4f02-b616-c8ae503d2b15)  
@@ -34,13 +34,15 @@ In "Layout" tab, select the body parts, then textures to the body parts. Unfortu
 Press "Z" to enable the materials.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/8c6f5fff-e703-4ae1-9900-d2ed99128b88)  
 
-After your model is fully textured, still on "layout" tab, hit the "A" on your keyboard, then hit "ctrl + j", this will merge the bodyparts.  
-
-Export the skin as a .fbx but at export uncheck the "add leaf bones" option.  
+After your model is fully textured, export the skin as a .fbx but at export uncheck the "add leaf bones" option.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/7ba6101e-5bce-486d-9754-205f17e7052c)  
 
 Now hold "ctrl" and select the skeleton on the hierachy, click right mouse click and hit delete.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/1fcf2f75-3d7b-4455-8d47-b35998963c9a)  
+
+On the layout tab, click "A" on your keyboard, this will select all model bodyparts. Click "ctrl + J" this will merge the model into a single object.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/06e11921-966b-4e8a-950a-3a0e03f8df3d)  
+
 
 Export the model as a .dff file.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/59186ee4-cbd9-41c1-9d28-2c5f18e42504)  
@@ -62,21 +64,20 @@ So, the .dff on 3ds max using RWIO.
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/36925ee8-dda9-4506-9477-2bc6e93e968a)  
 
 With the dff model selected, add the "skin wrap" modifier.  
-![as](https://github.com/jessicanataliagta/mutare/assets/114711189/301631c8-8905-4047-b210-32fd45981131)  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/6cd61d61-52b7-4e9f-8be4-b0dc673300e5)  
 
-On the modifier click on "add", this will change the mouse cursor to some kind of cross, click on top of the fbx model to select it.  
-![as](https://github.com/jessicanataliagta/mutare/assets/114711189/48a1dcf2-d070-43a1-9c56-a8ec98a8441b)  
-
+On the modifier click on "add", this will change the mouse cursor to some kind of cross, click on top of the fbx model parts to select it.  
 At bottom of the modifier click on "convert to skin".   
-![as](https://github.com/jessicanataliagta/mutare/assets/114711189/a50e92ca-3edc-4a50-8401-be5836a7cf04)  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/0ac054a3-9665-4ebf-9df0-0f42189ee7c1)  
 
- After that, you can delete skin wrap modifier and the fbx model with right mouse button > delete.   
+
+ After that, you can delete skin wrap modifier and the fbx models parts with right mouse button > delete.   
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/bca35600-c43c-49fc-babe-1dde5985f2df)  
 
 Now we have the rigged model with textures on 3ds max.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/d270dddb-0958-4448-ac1f-d7453d187da2)  
 
-Now we need to pose the character. For that, just import a similar pedestrian model from gta sa. In my exemple I'm converting a female model and a similar pedestrian model is named "ads", so I will import that dff there. To see a full list of gta sa pedestrians, you can see [here](https://wiki.multitheftauto.com/wiki/All_Skins_Page).  
+Now we need to pose the character. For that, just import a similar pedestrian model from gta sa. In my exemple I'm converting a female model and a similar pedestrian model is named "vbfycrp", so I will import that dff there. To see a full list of gta sa pedestrians, you can see [here](https://wiki.multitheftauto.com/wiki/All_Skins_Page).  
 
 See, the arms positions are different between the skins.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/f5f67f27-c131-4543-800d-7033b55e3756)  
@@ -133,7 +134,7 @@ Now delete the SkinData object from the scene.
 
 Now drag and drop the script "merge_gtav_ped_bone_2.ms" to the 3ds max window. 
 
-Now open the script listener window. There's any text inside, delete it. Drag and drop the script "copy_bones_position.ms" on the 3ds max, this will generate a list on the script listener window.  
+Now open the script listener window. If there's any text inside, delete it. Drag and drop the script "copy_bones_position.ms" on the 3ds max, this will generate a list on the script listener window.  
 
 Copy the list and paste on the "move_bones.ms" script.  Keep in mind to not copy the line with the name of the object model and that the last line should never end with the "," symbol.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/a12ac8f3-190c-432c-af70-deba3cfcc43f)  
