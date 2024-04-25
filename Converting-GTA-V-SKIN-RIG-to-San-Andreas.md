@@ -136,7 +136,7 @@ Now open the script listener window. There's any text inside, delete it. Drag an
 Copy the list and paste on the "move_bones.ms" script.  Keep in mind to not copy the line with the name of the object model and that the last line should never end with the "," symbol.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/a12ac8f3-190c-432c-af70-deba3cfcc43f)  
 
-Now go to utilities tab, click on "Extract Skin Data to Mesh" again. Then hide it from the scene. 
+Now go to utilities tab, click on "Extract Skin Data to Mesh" again. Then hide it from the scene.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/a5899ff5-0bbb-4627-939c-89986942c145)  
 
 Now import your original gta skin and drag and drop your edited "move_bones.ms" script to the scene. This should distort the original gta skin.  
@@ -157,17 +157,37 @@ On the bottom of the right menu, on "Material:" click on "Select ID", this will 
 
 Click on right mouse button on top of the skin modifier, then select "delete".  
 
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/e80b5be9-fffd-4ad5-8357-e93bea87acb2)  
+
+Select the GTA V skeleton and delete.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/306fb992-11e6-408b-bdd4-e6ad758c21fe)  
+
+Now on modifiers list, add the skin modifier again.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/ebb0ef2c-13a1-462d-9b27-bdfa1fca2143)  
+
+On the skin modifier, click on "Bones: Add", select all bones except for the Root bone.
+To select you can hold shift on the first bone then left mouse click on the last bone. Or click ctrl + A to select everything and hold ctrl + left mouse click to unselect the Root bone. Click on "Select".  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/4d9a2ff4-492a-454e-8b4a-36244d1f3521)  
+
+On scene explorer, hold "ctrl" keyboard key, click on the back to utilities tab, click on your skin model and the skindata to keep both of them selected at same time. Go back to utilities tab, then click on "Import Skin Data From Mesh".
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/7687ea46-f284-4e2a-9e97-b383156c8450)  
+
+This will open a new window. Click on "Match by Name" and select "Ok".  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/c9743f69-2067-4957-8dcb-93d1abb0a498)  
+
+Now you can delete the SkinData from the scene explorer.  
+
+On the scene explorer, select the root bone.  
+
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/6c1d02d3-b143-4ac5-a27b-243e4a4fc799)  
+
+Select "File" "Export" "Export". Give a file name, and in "Save as type" select "RenderWare model (*.dff). With the same export settings as bellow.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/cad1fe29-8315-48c6-ba5b-09fda927bde9)  
+
+Now import the textures to the .txd file and that's it, your character is ready.  
 
 
 
 
 
 
-
-
-
-
-
-
-
-tutorial still in progress  
