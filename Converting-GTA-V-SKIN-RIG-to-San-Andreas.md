@@ -188,4 +188,4 @@ Select "File" "Export" "Export". Give a file name, and in "Save as type" select 
 
 Now import the textures to the .txd file and that's it, your character is ready.  
 
-![as](https://github.com/jessicanataliagta/mutare/assets/114711189/615c1c40-c2b3-4d53-8197-701095ca8421)
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/99a7939d-2bb6-4a0b-9582-fa24a969d200)  
