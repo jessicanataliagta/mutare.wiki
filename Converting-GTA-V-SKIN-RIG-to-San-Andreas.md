@@ -1,6 +1,8 @@
 NOTE 1: This documentation is made to convert pedestrians from GTA V to GTA SA pedestrian. GTA V player and cutscene models might have different bones, so they will need specific scripts, I will make the scripts later. I belive that the entire process will remain the same.  
 
 NOTE 2: Allways save copies of your progress on blender and 3ds max, so you don't need to restart the process if you make a mistake.  
+
+NOTE 3: Scripts avalible on the folder "Game to Game" "GTA V to SA" "Convert gta v pedestrian to gta sa pedestrian"
 -
 Install [openiv](https://openiv.com)  
 Download blender and install the scripts: [blender_io_GTA5Ped](https://github.com/lucasvinbr/blender_io_GTA5Ped) (Sollumz does not work for this) and  [DragonFF](https://github.com/Parik27/DragonFF)  
@@ -186,8 +188,4 @@ Select "File" "Export" "Export". Give a file name, and in "Save as type" select 
 
 Now import the textures to the .txd file and that's it, your character is ready.  
 
-
-
-
-
-
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/615c1c40-c2b3-4d53-8197-701095ca8421)
