@@ -1,4 +1,6 @@
-NOTE: This documentation is made to convert pedestrians from GTA V to GTA SA pedestrian. GTA V player and cutscene models might have different bones, so they will need specific scripts, I will make the scripts later. I belive that the entire process will remain the same.
+NOTE 1: This documentation is made to convert pedestrians from GTA V to GTA SA pedestrian. GTA V player and cutscene models might have different bones, so they will need specific scripts, I will make the scripts later. I belive that the entire process will remain the same.  
+
+NOTE 2: Allways save copies of your progress on blender and 3ds max, so you don't need to restart the process if you make a mistake.  
 -
 Install [openiv](https://openiv.com)  
 Download blender and install the scripts: [blender_io_GTA5Ped](https://github.com/lucasvinbr/blender_io_GTA5Ped) (Sollumz does not work for this) and  [DragonFF](https://github.com/Parik27/DragonFF)  
@@ -22,10 +24,80 @@ Open the texture file and export all, in this case I use .dds format.
 Import the skin file on blender.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/97fe1a86-74ac-40c3-8866-99455316c106)  
 Go for the "Scripting" tab, drag and drop the "gtav_ped_build.py" there and hit the "play" button" on top.  
-![as](https://github.com/jessicanataliagta/mutare/assets/114711189/bf432cd5-fc25-46c3-9572-91b02ac3e39d)  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/bf432cd5-fc25-46c3-9572-91b02ac3e39d) 
 
-In "Layout" tab, select the body parts, then textures to the body parts. Unfortunately the import script does not import textured models so we need to add textures manually. A weird thing is that in this importer, the materials don't even have materials ID, so if a body part has more than one texture I don't know how to assign texture
+In "Layout" tab, select the body parts, then textures to the body parts. Unfortunately the import script does not import textured models so we need to add textures manually. A weird thing is that in this importer, the materials don't even have materials ID, so if a body part has more than one texture I don't know how to assign textures to it, maybe you could try a script to separate the mesh by materials.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/a1e50a0e-1c41-4ff0-be62-a2dd3ec43619)  
+
+Press "Z" to enable the materials.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/8c6f5fff-e703-4ae1-9900-d2ed99128b88)  
+
+After your model is fully textured, still on "layout" tab, hit the "A" on your keyboard, then hit "ctrl + j", this will merge the bodyparts.  
+
+Export the skin as a .fbx but at export uncheck the "add leaf bones" option.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/7ba6101e-5bce-486d-9754-205f17e7052c)  
+
+Now hold "ctrl" and select the skeleton on the hierachy, click right mouse click and hit delete.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/1fcf2f75-3d7b-4455-8d47-b35998963c9a)  
+
+Export the model as a .dff file.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/59186ee4-cbd9-41c1-9d28-2c5f18e42504)  
+
+Now we are done with blender. Let's move to 3DS Max.  
+
+On 3ds max is necessary that you enable the "Scene Explorer" window on the tools tab.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/4530e142-620b-4a3e-b186-99498e8c2514)  
+
+And to see textured models on 3D max you need to add a texture path on cutstomize > Configure Projects Paths and click on "Add" to select the folder with textures. What I do in my case is make a folder and allways add my textures there.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/fb1a6d88-3e8d-4a51-aad2-94315f47a5b8)  
+
+Now open the .fbx on 3DS Max, the texture will be broken like this:  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/1b47f674-d245-441d-a444-df56aea35608)  
+
+The problem is, no matter wich export format or setting we use from blender to 3ds max, it allways breaks the textures. I don't know how to fix it properly. The only way I managed to fix it was by exporting as a .dff, but the .dff export tool do not support rigged characters, that's why I deleted the skeleton before.  
+
+So, the .dff on 3ds max using RWIO.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/36925ee8-dda9-4506-9477-2bc6e93e968a)  
+
+With the dff model selected, add the "skin wrap" modifier.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/301631c8-8905-4047-b210-32fd45981131)  
+
+On the modifier click on "add", this will change the mouse cursor to some kind of cross, click on top of the fbx model to select it.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/48a1dcf2-d070-43a1-9c56-a8ec98a8441b)  
+
+At bottom of the modifier click on "convert to skin".   
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/a50e92ca-3edc-4a50-8401-be5836a7cf04)  
+
+ After that, you can delete skin wrap modifier and the fbx model with right mouse button > delete.   
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/bca35600-c43c-49fc-babe-1dde5985f2df)  
+
+Now we have the rigged model with textures on 3ds max.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/d270dddb-0958-4448-ac1f-d7453d187da2)  
+
+Now we need to pose the character. For that, just import a similar pedestrian model from gta sa. In my exemple I'm converting a female model and a similar pedestrian model is named "ads", so I will import that dff there. To see a full list of gta sa pedestrians, you can see [here](https://wiki.multitheftauto.com/wiki/All_Skins_Page).  
+
+See, the arms positions are different between the skins.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/f5f67f27-c131-4543-800d-7033b55e3756)  
+
+Hide both models clicking on the "eye" icon on the scene explorer, then select the GTA V arm bone.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/e759130a-14a0-4aed-b674-dc8f4dea1285)  
+
+Now unhide the models, click right mouse button and click on the rotate box and slide the number to rotate.  In my case "20,0" on Y was ok. Make sure to remember the number you used, so you can use again on the other arm (otherwise it will lose the symmetry).  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/4b033f3e-a055-4f8a-9990-c2029ff2fa52) 
+
+Again, hide the models, select the other arm bone, unhide the models, rotate the bone with the same setting.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/841ef435-201f-43fd-b13f-32fec4291aad)  
+
+I'm not sure, but maybe a 20,0 and -20,0 arm bone rotation will be enough on all cases. If it is, then I can probably make a script to auto rotate. I need to test it better first, for the moment, rotate manually.  
+
+Now that our GTA V skin is posed, delete the original gta sa skin selecting the model and root on the scene explorer.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/6c535b10-20ff-4ccc-9e33-816169b1a884)  
+
+
+
+
+
+
 
 
 tutorial still in progress  
