@@ -139,8 +139,24 @@ Copy the list and paste on the "move_bones.ms" script.  Keep in mind to not copy
 Now go to utilities tab, click on "Extract Skin Data to Mesh" again. Then hide it from the scene. 
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/a5899ff5-0bbb-4627-939c-89986942c145)  
 
-Now import your original gta skin and drag and drop your edited "move_bones.ms" script to the scene. This sould distort the original gta skin.  
+Now import your original gta skin and drag and drop your edited "move_bones.ms" script to the scene. This should distort the original gta skin.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/bdde01b8-709b-4631-abfa-2e4b58e848f5)  
+
+Select the original gta model, select "Editable Mesh" and select "Yes".  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/23f9e9f5-14c7-46fe-bc6e-ab3fe480c21d)  
+
+Click on "Attach", move your mouse to the scene explorer, there, the mouse cursor will turn into some kind of cross. Select your new model from gta v. Then select "ok" on the window.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/54c6c488-1ba8-47a5-a240-6407273da339)  
+
+Select the triangle icon, then click on a part of the original gta model.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/2de14001-af6a-440f-aa06-d91aaff3ccad)  
+
+This will make a red selection on the area.  
+On the bottom of the right menu, on "Material:" click on "Select ID", this will turn the original gta model totally red. Hit "delete" key on your keyboard. But keep in mind that some characters have more than one material, so if you can still see parts of the original gta model on the scene, click on it and do the process again to delete it.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/b09420f9-27c6-4658-9b53-ad1e699cb244)  
+
+Click on right mouse button on top of the skin modifier, then select "delete".  
+
 
 
 
