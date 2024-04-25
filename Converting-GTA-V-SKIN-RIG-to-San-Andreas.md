@@ -93,6 +93,60 @@ I'm not sure, but maybe a 20,0 and -20,0 arm bone rotation will be enough on all
 Now that our GTA V skin is posed, delete the original gta sa skin selecting the model and root on the scene explorer.  
 ![as](https://github.com/jessicanataliagta/mutare/assets/114711189/6c535b10-20ff-4ccc-9e33-816169b1a884)  
 
+Attention: Make sure to save the scene as a .max file.  
+
+Drag and drop the script "merge_gtav_ped_bone_1.ms" to the 3ds max.  
+
+Now we will do the same task several times, so pay attention.  
+
+Go the utilities tab, click on "more" and select "SkinUtilities", this will open a new window to import and extract. In this case click on "Extract Skin Data To Mesh".  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/e4cd9232-51a0-43c7-9119-c5db44c7e2a9)  
+
+This will create a solid color model that start with "SkinData".  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/593cd061-91d9-4faf-a95c-9e497b100907)  
+
+Now select the skin model and the skeleton, then delete them.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/23df9b0a-e077-44ee-8690-2a3dbda892df)  
+
+Now only the SkinData is left on the scene.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/e527cea7-d711-4f49-a757-30b6fd1311a7)  
+
+Click on file > import > merge and select the .max file that you saved before.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/2c7b2b8b-b9f4-45ee-adbb-243f2c52f15b)  
+
+Clcik on "all" then on "ok".  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/f5079c63-880f-47c3-8af6-497741377342)  
+
+Click on the skin, then clik right mouse button and select "collapse all" on the skin modifier. Then add the skin modifier again and on "bones" re-add the bones back.  TIP: On the select bones window you can select all with "ctrl + a" then while holding "ctrl" you can uncheck the skindata and the container.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/084ef94c-9033-4352-98f4-61f77902d6d7)  
+
+On the scene explorer, while holding "CTRL", select the skin model and the SkinData.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/b6acaa4e-5490-44eb-ac5c-768a26532ca8)  
+
+On the utilities tab, click on "Import Skin Data From Mesh", click on "Match by Name" and hit "ok".  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/b897eabc-002d-4505-a8ab-ebecb06b5505)  
+
+Now delete the SkinData object from the scene.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/db8c1689-c06d-4d18-b477-ce42e4ef624b)
+
+Now drag and drop the script "merge_gtav_ped_bone_2.ms" to the 3ds max window. 
+
+Now open the script listener window. There's any text inside, delete it. Drag and drop the script "copy_bones_position.ms" on the 3ds max, this will generate a list on the script listener window.  
+
+Copy the list and paste on the "move_bones.ms" script.  Keep in mind to not copy the line with the name of the object model and that the last line should never end with the "," symbol.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/a12ac8f3-190c-432c-af70-deba3cfcc43f)  
+
+Now go to utilities tab, click on "Extract Skin Data to Mesh" again. Then hide it from the scene. 
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/a5899ff5-0bbb-4627-939c-89986942c145)  
+
+Now import your original gta skin and drag and drop your edited "move_bones.ms" script to the scene. This sould distort the original gta skin.  
+![as](https://github.com/jessicanataliagta/mutare/assets/114711189/bdde01b8-709b-4631-abfa-2e4b58e848f5)  
+
+
+
+
+
+
 
 
 
