@@ -18,6 +18,10 @@ Drag and drop "copy_bones_position.ms" to inside 3ds max. This will show a list 
 
 Open move_bones.ms on a text editor (I recomend Notepad++), and paste your list on it then save.  
 ![1](https://github.com/jessicanataliagta/mutare/assets/114711189/af17dea4-e454-4a34-9184-dad0d88b0d79)  
+Duplicate the line "Pelvis".  
+![image](https://github.com/jessicanataliagta/mutare/assets/114711189/add8bdbe-ed31-49f1-b49b-3ad492b7bead)  
+Rename it to "Root" (Note that root has no space in front of the name).
+![image](https://github.com/jessicanataliagta/mutare/assets/114711189/d683d524-fc1d-40bb-9fc0-0bfe9fd10ac0)  
 
 Select your character, go to utilities, select "More" and select "SkinUtilities" and select "Ok".  
 ![1](https://github.com/jessicanataliagta/mutare/assets/114711189/be8f18d6-27e6-4c88-aa32-76743891fb45)  
